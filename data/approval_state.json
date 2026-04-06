@@ -1,0 +1,265 @@
+{
+  "3dd6a90c054d": {
+    "id": "3dd6a90c054d",
+    "job_id": "3dd6a90c054d",
+    "company": "",
+    "title": "",
+    "role": "",
+    "score": 0.75,
+    "score_pct": "75%",
+    "score_explanation": "Candidate has relevant skills in AI, LLM, and multi-agent systems but lacks extensive professional experience.",
+    "job_url": "https://in.linkedin.com/jobs/view/senior-principal-ai-engineer-%E2%80%93-genai-agentic-ai-ml-ops-at-alten-india-4394459658?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+    "jd": "We are looking for talented professionals with strong expertise in Generative AI, Agentic AI systems, and Machine Learning to design and build intelligent, scalable, and production-grade AI solutions. This includes working on LLM-based applications, multi-agent systems, and end-to-end ML pipelines.\n\nKey Responsibilities:\n\n1. Machine Learning & Statistical Modelling\n\u2022 Build and optimize ML models (regression, classification, clustering, time series, sequence models)\n\u2022 Perform feature engineering, EDA, and data quality analysis\n\u2022 Apply statistical modelling, experimental design, and performance evaluation\n\u2022 Develop scalable ML pipelines for structured and unstructured data\n\n2. GenAI / LLM Application Development\n\u2022 Develop GenAI applications using LangChain, LangGraph\n\u2022 Build and optimize RAG pipelines (retrieval, reranking, chunking, vector DBs like FAISS, OpenSearch, PGVector)\n\u2022 Design advanced prompt engineering strategies (ReAct, Chain-of-Thought, self-reflection loops)\n\u2022 Integrate LLM solutions with enterprise applications, APIs, and data systems\n\n3. Agentic Systems & MCP\n\u2022 Design and implement agentic workflows (tool-calling agents, planner\u2013executor systems, multi-agent architectures)\n\u2022 Build and manage Model Context Protocol (MCP) servers for tool integration\n\u2022 Implement memory architectures (episodic, semantic, vector-based memory)\n\u2022 Develop and evaluate agent systems using LangSmith\n\n4. Evaluation, Observability & Quality\n\u2022 Define evaluation frameworks for ML and GenAI systems (precision@k, recall@k, grounding quality, hallucination checks)\n\u2022 Use LangSmith for tracing, monitoring, regression testing, and system-level evaluation\n\u2022 Ensure reliability, scalability, and transparency of AI systems\n\n5. Cloud ML-Ops & Engineering\n\u2022 Manage ML lifecycle: model deployment, monitoring, data drift, and concept drift\n\u2022 Work across AWS / Azure / Databricks environments\n\u2022 Collaborate with engineering teams for production deployment\n\u2022 Follow best practices in Git, GitHub, Docker, and documentation\n\n6. Leadership & Collaboration (for senior roles)\n\u2022 Drive technical direction and architecture decisions\n\u2022 Collaborate with product teams to define AI features and solutions\n\u2022 Mentor teams and contribute to AI strategy\n\nRequired Skills & Experience:\n\u2022 5\u201315 years of experience in Machine Learning, GenAI, and ML-Ops\n\u2022 Strong programming expertise in Python, PySpark, SQL\n\u2022 Experience with Scikit-Learn, XGBoost, LightGBM, Random Forest\n\u2022 Hands-on expertise with LangChain, LangGraph, LangSmith\n\u2022 Experience with RAG architectures and vector databases\n\u2022 Exposure to multi-agent systems and orchestration frameworks\n\u2022 Experience with MLflow / SageMaker / Databricks\n\u2022 Strong understanding of LLM evaluation, safety, and performance optimization\n\u2022 Proven experience building production-grade AI/GenAI systems",
+    "cold_email": "**Subject:** Excited About the [Role Name] Opportunity at [Company Name]  \n\nHi [Recipient's Name],  \n\nI\u2019m Shivam Sharma, a 2nd-year B.Tech AI & ML student specializing in **Generative AI** and **Agentic AI systems**. I came across the [Role Name] at [Company Name] and was immediately drawn to your work in building cutting-edge **LLM-based applications** and **multi-agent systems**\u2014areas I\u2019m deeply passionate about.  \n\nMy hands-on experience includes developing scalable **GenAI solutions** using LangChain, LangGraph, and RAG architectures, along with designing end-to-end **Machine Learning** pipelines for structured and unstructured data. I\u2019ve also focused on hallucination mitigation and autonomous workflows, ensuring robust performance in production-grade AI systems.  \n\nI\u2019d love to discuss how my skills align with your needs. Could we schedule a quick 15-minute call at your convenience? Looking forward to your thoughts!  \n\nBest regards,  \nShivam Sharma",
+    "tailored_resume": {
+      "name": "Shivam Sharma",
+      "title": "AI Engineer | Agentic AI & LLM Systems | RAG & Multi-Agent Architect",
+      "contact": {
+        "location": "Hapur, Uttar Pradesh, India",
+        "phone": "+91 9627088531",
+        "email": "shivam42025sharma@gmail.com",
+        "linkedin": "linkedin.com/in/shivam-sharma-ai",
+        "github": "github.com/panditjicode2025"
+      },
+      "summary": "2nd-year B.Tech AI & ML student specializing in Generative AI and Agentic AI systems. Proven expertise in building LLM-based applications, multi-agent systems, and end-to-end ML pipelines. Hands-on experience with LangChain, LangGraph, and RAG architectures for scalable GenAI solutions. Strong foundation in statistical modelling, feature engineering, and performance evaluation of ML models. Passionate about deploying production-grade AI systems with a focus on hallucination mitigation and autonomous workflows.",
+      "skills": {
+        "programming": [
+          "Python",
+          "SQL"
+        ],
+        "ml_ai": [
+          "Classification",
+          "Clustering",
+          "Anomaly Detection",
+          "Feature Engineering",
+          "Model Evaluation",
+          "LoRA",
+          "QLoRA",
+          "RLHF",
+          "Statistical Modelling",
+          "Generative AI"
+        ],
+        "llm_systems": [
+          "LangChain",
+          "LangGraph",
+          "MCP",
+          "RAG",
+          "Multi-Agent Systems",
+          "Agentic AI Systems",
+          "Prompt Engineering",
+          "OpenAI API",
+          "Hugging Face",
+          "LLM-based Applications"
+        ],
+        "frameworks": [
+          "FastAPI",
+          "Streamlit",
+          "TensorFlow",
+          "PyTorch",
+          "Scikit-learn"
+        ],
+        "vector_dbs": [
+          "FAISS",
+          "Pinecone",
+          "ChromaDB"
+        ],
+        "data": [
+          "Pandas",
+          "NumPy",
+          "PostgreSQL"
+        ],
+        "tools": [
+          "Git",
+          "Docker",
+          "Linux",
+          "Ollama",
+          "Jupyter Notebook"
+        ]
+      },
+      "projects": [
+        {
+          "name": "Agentic AI Job Search Tool",
+          "tech": [
+            "Python",
+            "LangChain",
+            "LangGraph",
+            "MCP",
+            "FastAPI"
+          ],
+          "bullets": [
+            "Built autonomous AI agent that searches 500+ job listings based on user skills and preferences, reducing manual search time by ~70%.",
+            "Implemented multi-agent workflows using LangGraph with planning, memory, and tool usage to analyze job descriptions and extract required skills.",
+            "Automated resume tailoring and recruiter email generation using LLM prompts, achieving highly personalized outreach.",
+            "Designed notification system to track job applications and status in real-time."
+          ],
+          "highlights": [
+            "LangGraph",
+            "multi-agent systems",
+            "MCP",
+            "autonomous agent",
+            "Agentic AI systems"
+          ]
+        },
+        {
+          "name": "Enterprise RAG System",
+          "tech": [
+            "Python",
+            "LangChain",
+            "FAISS",
+            "FastAPI"
+          ],
+          "bullets": [
+            "Built production-grade RAG pipeline supporting 100K+ document indexing with hybrid retrieval achieving <100ms query latency.",
+            "Implemented semantic chunking and re-ranking to significantly reduce hallucination rates in LLM responses.",
+            "Deployed with FastAPI backend supporting concurrent users with optimized vector search."
+          ],
+          "highlights": [
+            "RAG",
+            "FAISS",
+            "hallucination mitigation",
+            "production-grade",
+            "GenAI applications"
+          ]
+        },
+        {
+          "name": "Neural Search Engine",
+          "tech": [
+            "Python",
+            "NLP",
+            "Sentence Transformers",
+            "FAISS"
+          ],
+          "bullets": [
+            "Built semantic search engine using vector similarity instead of keyword matching, improving search relevance by ~45% over baseline.",
+            "Implemented text preprocessing and embeddings pipeline; designed ranking mechanism using cosine similarity."
+          ],
+          "highlights": [
+            "semantic search",
+            "vector similarity",
+            "embeddings",
+            "NLP"
+          ]
+        },
+        {
+          "name": "Neural News Recommendation System",
+          "tech": [
+            "Python",
+            "ML",
+            "Scikit-learn"
+          ],
+          "bullets": [
+            "Developed personalized news recommendation model using similarity-based ranking on large-scale user interaction datasets.",
+            "Processed and cleaned 50K+ article records to improve user-specific content relevance and engagement."
+          ],
+          "highlights": [
+            "recommendation system",
+            "collaborative filtering",
+            "large-scale data",
+            "Machine Learning"
+          ]
+        },
+        {
+          "name": "Credit Card Fraud Detection",
+          "tech": [
+            "Python",
+            "Scikit-learn",
+            "XGBoost"
+          ],
+          "bullets": [
+            "Built ML model to detect fraudulent transactions achieving 97.3% AUC-ROC on highly imbalanced dataset.",
+            "Applied SMOTE oversampling and ensemble methods to handle class imbalance effectively."
+          ],
+          "highlights": [
+            "XGBoost",
+            "imbalanced data",
+            "SMOTE",
+            "AUC-ROC",
+            "anomaly detection"
+          ]
+        },
+        {
+          "name": "Customer Churn Prediction",
+          "tech": [
+            "Python",
+            "ML",
+            "Pandas"
+          ],
+          "bullets": [
+            "Developed predictive model to identify at-risk customers with 89% precision, enabling proactive retention strategies.",
+            "Performed feature engineering across 20+ behavioral signals and evaluated multiple classification algorithms."
+          ],
+          "highlights": [
+            "churn prediction",
+            "feature engineering",
+            "classification",
+            "precision"
+          ]
+        },
+        {
+          "name": "Samasya-Setu Community Platform",
+          "tech": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+          ],
+          "bullets": [
+            "Built community-driven platform allowing users to post and solve local civic issues with responsive UI.",
+            "Implemented problem categorization and upvoting system to prioritize community concerns."
+          ],
+          "highlights": [
+            "full-stack",
+            "JavaScript",
+            "responsive UI",
+            "community platform"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.Tech in Computer Science (AI & ML)",
+          "institution": "Sanskar College of Engineering and Technology",
+          "location": "Uttar Pradesh",
+          "graduation": "Expected 2027",
+          "coursework": [
+            "Deep Learning",
+            "Natural Language Processing",
+            "Data Structures & Algorithms",
+            "Machine Learning",
+            "Computer Vision"
+          ]
+        },
+        {
+          "degree": "Intermediate (PCM)",
+          "institution": "Tagore Inter College",
+          "location": "Hapur, Uttar Pradesh",
+          "graduation": "2024"
+        }
+      ],
+      "strengths": [
+        "Production-mindset: Builds systems optimized for real-world deployment, not just prototypes",
+        "Deep LLM expertise: Fine-tuning (LoRA/QLoRA/RLHF), RAG, multi-agent orchestration, and MCP integration",
+        "Fast learner: Self-driven 2nd-year student with hands-on experience across 6+ end-to-end AI projects",
+        "Open Source contributor: Active GitHub profile with AI/ML projects"
+      ],
+      "target_roles": [
+        "AI Engineer",
+        "LLM Engineer",
+        "MLOps Engineer",
+        "ML Engineer",
+        "Backend Engineer (AI)"
+      ],
+      "work_preferences": {
+        "modes": [
+          "Remote",
+          "Hybrid",
+          "On-site"
+        ],
+        "open_to_internships": true,
+        "open_to_full_time": true
+      }
+    },
+    "hr_email": "",
+    "recruiter_name": "",
+    "status": "details"
+  }
+}
